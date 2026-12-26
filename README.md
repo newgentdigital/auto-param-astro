@@ -282,3 +282,12 @@ Do not use this alongside the integration; it would register the middleware twic
 ## Contributors
 
 [![Contributors to @newgentdigital/auto-param-astro](https://contrib.rocks/image?repo=newgentdigital/auto-param-astro)](https://github.com/newgentdigital/auto-param-astro/graphs/contributors)
+
+## License
+
+Copyright 2025-2026 Newgent AB. Licensed under the [Mozilla Public License 2.0](LICENSE).
+
+You may use, modify and distribute it, including commercially and as part of
+closed-source software. If you distribute files covered by the license, changed
+or not, you must keep them under MPL-2.0, make their source available and keep
+their notices. The license grants no rights to the Newgent name or marks.

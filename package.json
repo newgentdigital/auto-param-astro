@@ -18,9 +18,9 @@
     "url": "https://github.com/newgentdigital/auto-param-astro",
     "email": "engineering@newgent.digital"
   },
-  "license": "AGPL-3.0-or-later",
+  "license": "MPL-2.0",
   "author": {
-    "name": "Newgent",
+    "name": "Newgent AB",
     "email": "engineering@newgent.digital",
     "url": "https://newgent.digital/"
   },
