@@ -1,5 +1,5 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
   "sortImports": true,
-  "ignorePatterns": ["bun.lock", "CHANGELOG.md"]
+  "ignorePatterns": ["bun.lock", "CHANGELOG.md", "LICENSE.md"]
 }
