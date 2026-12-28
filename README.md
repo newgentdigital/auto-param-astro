@@ -285,7 +285,7 @@ Do not use this alongside the integration; it would register the middleware twic
 
 ## License
 
-Copyright 2025-2026 Newgent AB. Licensed under the [Mozilla Public License 2.0](LICENSE).
+Copyright 2025-2026 Newgent AB. Licensed under the [Mozilla Public License 2.0](LICENSE.md).
 
 You may use, modify and distribute it, including commercially and as part of
 closed-source software. If you distribute files covered by the license, changed
